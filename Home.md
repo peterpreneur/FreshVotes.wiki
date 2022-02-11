@@ -6,6 +6,6 @@ Fresh Votes App Requirements
 * A **visitor** can view the **page**(s) that the **business owner** shares.
 * **Visitors** can update/downvotes **features** that have been recommended.
 * The number of up/down votes should be limited per **visitor** & **page**.
-* The recommended **features** should allow for a title description and other **visitors** should be allowed to leave comments on each recommended feature. Business owner should be allowed to **comment** on the **features** as well.
+* The recommended **features** should allow for a **title** **description** and other **visitors** should be allowed to leave comments on each recommended feature. Business owner should be allowed to **comment** on the **features** as well.
 * **Business owners** should be able to "mark" features with on **status** (closed, open, considering, planned, in progress)
 
